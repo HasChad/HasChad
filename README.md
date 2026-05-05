@@ -1,8 +1,8 @@
 I draw. I animate. I code
 
-[Dotfiles](https://github.com/HasChad/dotfiles)
+[Dotfiles](https://github.com/HasChad/dotfiles) <br/>
 
-**Projects**
+**Projects** <br/>
 [Bevy Shooting Range](https://github.com/HasChad/bevy-shooting-range) [ d ] <br/>
 [First Person Hopper](https://github.com/HasChad/first-person-hopper) [ f ] <br/>
 [RayShooter](https://github.com/HasChad/rayshooter) [ d ] <br/>
