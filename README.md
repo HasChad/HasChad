@@ -3,14 +3,14 @@ I draw. I animate. I code
 [Dotfiles](https://github.com/HasChad/dotfiles) <br/>
 
 **Projects** <br/>
-[Bevy Shooting Range](https://github.com/HasChad/bevy-shooting-range) [ d ] <br/>
-[First Person Hopper](https://github.com/HasChad/first-person-hopper) [ f ] <br/>
-[RayShooter](https://github.com/HasChad/rayshooter) [ d ] <br/>
-[WFC-Rails](https://github.com/HasChad/wfc-rails) [ f ] <br/>
-[Macro-Sand](https://github.com/HasChad/macro-sand) [ f ] <br/>
-[Terrain-Gen](https://github.com/HasChad/terrain-gen) [ f ] <br/>
-[Cliq](https://github.com/HasChad/cliq) [ d ] <br/>
-[QuadVec](https://github.com/HasChad/QuadVec) [ f ] <br/>
-[Doom Launcher](https://github.com/HasChad/doom-launcher) [ f ] <br/>
+[Bevy Shooting Range](https://github.com/HasChad/bevy-shooting-range) [ d ] FPS shooting range game <br/>
+[First Person Hopper](https://github.com/HasChad/first-person-hopper) [ f ] 2D FPS kick-ups style game <br/>
+[RayShooter](https://github.com/HasChad/rayshooter) [ d ] Top-down 2D zombie shooter game <br/>
+[Cliq](https://github.com/HasChad/cliq) [ d ] Terminal-based AI chat client built with Ratatui and Groq API <br/>
+[QuadVec](https://github.com/HasChad/QuadVec) [ f ] Simple vector drawing app <br/>
+[WFC-Rails](https://github.com/HasChad/wfc-rails) [ f ] Random continuous railway generator with wave function collapse algorithm  <br/>
+[Macro-Sand](https://github.com/HasChad/macro-sand) [ f ] Falling sand game made with <br/>
+[Terrain-Gen](https://github.com/HasChad/terrain-gen) [ f ] Random terrain generator with perlin noise and custom shader <br/>
+[Doom Launcher](https://github.com/HasChad/doom-launcher) [ d ] Launcher for playing DooM mods and maps with your choice of source-port <br/>
 
 *f - finished, d - developing*
