@@ -2,7 +2,7 @@ I draw. I animate. I code
 
 [Dotfiles](https://github.com/HasChad/dotfiles) <br/>
 
-**Projects** <br/>
+## Projects <br/>
 [Bevy Shooting Range](https://github.com/HasChad/bevy-shooting-range) **[ d ]** FPS shooting range game <br/>
 [First Person Hopper](https://github.com/HasChad/first-person-hopper) **[ f ]** 2D FPS kick-ups style game <br/>
 [RayShooter](https://github.com/HasChad/rayshooter) **[ d ]** Top-down 2D zombie shooter game <br/>
