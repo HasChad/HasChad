@@ -1,6 +1,7 @@
 I draw. I animate. I code
 
 [Dotfiles](https://github.com/HasChad/dotfiles) <br/>
+[Personal Website](https://haschad.github.io/) <br/>
 
 ## Projects <br/>
 [Bevy Shooting Range](https://github.com/HasChad/bevy-shooting-range) **[ d ]** FPS shooting range game <br/>
