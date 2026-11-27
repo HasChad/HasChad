@@ -12,6 +12,5 @@ I draw. I animate. I code
 [WFC-Rails](https://github.com/HasChad/wfc-rails) **[ f ]** Random continuous railway generator with wave function collapse algorithm  <br/>
 [Macro-Sand](https://github.com/HasChad/macro-sand) **[ f ]** Falling sand game made with <br/>
 [Terrain-Gen](https://github.com/HasChad/terrain-gen) **[ f ]** Random terrain generator with perlin noise and custom shader <br/>
-[Doom Launcher](https://github.com/HasChad/doom-launcher) **[ f ]** Launcher for playing DooM mods and maps with your choice of source-port <br/>
 
 ***f** - finished, **d** - developing*
